@@ -1,0 +1,2 @@
+{"id": "text_stats", "prompt": "Implement top_words() in text_stats.py according to its docstring. Make sure the tests pass.",
+ "tests_note": "Spec is fully in the docstring; hidden tests cover ties, apostrophes and edge values of n."}

@@ -1,0 +1,2 @@
+{"id": "business_days", "prompt": "business_days_between() in calendar_utils.py returns wrong numbers. Fix it so it matches its docstring and the tests pass.",
+ "tests_note": "Hidden tests cover holidays, the half-open range and the ValueError case."}

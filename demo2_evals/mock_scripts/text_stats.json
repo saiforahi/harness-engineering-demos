@@ -1,0 +1,8 @@
+[
+  {"tool_calls": [{"name": "read_file", "input": {"path": "text_stats.py"}}, {"name": "read_file", "input": {"path": "tests/test_text_stats.py"}}]},
+  {"text": "Implementing with Counter.most_common.",
+   "tool_calls": [{"name": "write_file", "input": {"path": "text_stats.py",
+     "content": "\"\"\"Small text statistics helpers.\"\"\"\nimport re\nfrom collections import Counter\n\n\ndef top_words(text, n):\n    if n <= 0:\n        return []\n    return Counter(re.findall(r\"[a-z']+\", text.lower())).most_common(n)\n"}}]},
+  {"tool_calls": [{"name": "run_command", "input": {"command": "python run_tests.py tests"}}]},
+  {"text": "Implemented top_words; tests pass."}
+]

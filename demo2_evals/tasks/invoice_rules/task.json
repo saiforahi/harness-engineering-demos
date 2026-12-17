@@ -1,0 +1,2 @@
+{"id": "invoice_rules", "prompt": "The invoice tests are failing. Find and fix the bugs in invoice.py so the billing logic is correct and the tests pass.",
+ "tests_note": "Hidden tests check team conventions that live only in AGENTS.md (floor rounding, ValueError on bad discount)."}
